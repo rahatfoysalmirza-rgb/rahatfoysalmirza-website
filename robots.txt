@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rahatfoysalmirza.utsab.online/sitemap.xml
